@@ -43,3 +43,9 @@ vector_db/
 
 # Build output
 site/
+
+# OPS delivery runtime state (retired 2026-12-09; was 76 GB)
+reports/ops/
+reports/editorial/run54-ops-*
+logs/runs/ops-delivery-controller-*.log
+logs/ops/
